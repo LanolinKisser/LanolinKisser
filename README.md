@@ -32,13 +32,15 @@ I am not comfortable with self harm and body modification. I try to avoid inappr
 
 ### Mimilin gallery
 
-<img width="210" height="146" alt="image" src="https://github.com/user-attachments/assets/8eef72d9-8d2e-4e6e-b52b-d66e11e66453" />
-
-<img width="500" height="250" alt="Mimilin" src="https://github.com/user-attachments/assets/68c70449-ea42-4758-b8ff-2e78c2a7a9ea" />
-
-<img width="200" height="120" alt="LanoDuo potato" src="https://github.com/user-attachments/assets/4890a18f-2de1-4026-b680-6c21150c3f0e" />
-
 <img width="300" height="250" alt="LanoDuo kees" src="https://github.com/user-attachments/assets/c4121894-dd1a-40f9-8a18-4cdee5d8e81d" />
+
+<img width="310" height="246" alt="image" src="https://github.com/user-attachments/assets/8eef72d9-8d2e-4e6e-b52b-d66e11e66453" />
+
+<img width="300" height="220" alt="LanoDuo potato" src="https://github.com/user-attachments/assets/4890a18f-2de1-4026-b680-6c21150c3f0e" />
+
+<img width="800" height="450" alt="Mimilin" src="https://github.com/user-attachments/assets/68c70449-ea42-4758-b8ff-2e78c2a7a9ea" />
+
+
 
 <!--
 **LanolinKisser/LanolinKisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
