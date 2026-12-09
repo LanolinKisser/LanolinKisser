@@ -36,6 +36,9 @@ I am not comfortable with self harm and body modification. I try to avoid inappr
 
 <img width="310" height="246" alt="image" src="https://github.com/user-attachments/assets/8eef72d9-8d2e-4e6e-b52b-d66e11e66453" />
 
+<img width="310" height="246" alt="image" src="https://github.com/user-attachments/assets/740a42a8-512d-4af7-9f3f-72bf6c266d7b" />
+
+
 <img width="300" height="220" alt="LanoDuo potato" src="https://github.com/user-attachments/assets/4890a18f-2de1-4026-b680-6c21150c3f0e" />
 
 <img width="800" height="450" alt="Mimilin" src="https://github.com/user-attachments/assets/68c70449-ea42-4758-b8ff-2e78c2a7a9ea" />
