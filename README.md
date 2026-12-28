@@ -43,6 +43,13 @@ I am not comfortable with self harm and body modification. I try to avoid inappr
 
 <img width="800" height="450" alt="Mimilin" src="https://github.com/user-attachments/assets/68c70449-ea42-4758-b8ff-2e78c2a7a9ea" />
 
+<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/520f04fd-e03f-481c-9d48-3e509d1331e4" />
+
+<img width="300" height="300" alt="Screenshot 2026-12-28 005539" src="https://github.com/user-attachments/assets/bb93fbee-bef6-4dfa-bfc1-d2cba52cccbc" />
+
+
+
+
 
 
 <!--
